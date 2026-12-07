@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اتصل بنا | NESDA</title>
+<meta name="description" content="منصة الوكالة الوطنية لدعم وتنمية المقاولاتية - مشروع جامعي تجريبي غير رسمي">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b5ed7'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>N</text></svg>">
+</head>
+<body data-page="contact">
+<header id="site-header"></header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a> / اتصل بنا</div>
+      <h1>اتصل بنا</h1>
+      <p>فريقنا رهن إشارتكم للرد على استفساراتكم</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid" style="grid-template-columns:1.1fr .9fr;align-items:start" id="contactGrid">
+      <div class="form-card">
+        <h3 style="margin-bottom:22px"><i class="fa-solid fa-envelope-open-text" style="color:var(--primary)"></i> أرسل لنا رسالة</h3>
+        <form id="contactForm" class="form-grid" novalidate>
+          <div class="field"><label>الاسم الكامل <span class="req">*</span></label><input name="name" required><span class="err-msg">أدخل الاسم</span></div>
+          <div class="field"><label>البريد الإلكتروني <span class="req">*</span></label><input type="email" name="email" required><span class="err-msg">أدخل بريداً صحيحاً</span></div>
+          <div class="field"><label>رقم الهاتف <span class="req">*</span></label><input type="tel" name="phone" required><span class="err-msg">أدخل رقم هاتف صحيح</span></div>
+          <div class="field"><label>موضوع الرسالة <span class="req">*</span></label><input name="subject" required><span class="err-msg">أدخل الموضوع</span></div>
+          <div class="field full"><label>نص الرسالة <span class="req">*</span></label><textarea name="body" rows="5" required></textarea><span class="err-msg">اكتب نص الرسالة</span></div>
+          <div class="field full"><button class="btn btn-primary btn-block" type="submit"><i class="fa-solid fa-paper-plane"></i> إرسال الرسالة</button></div>
+        </form>
+      </div>
+      <div>
+        <div class="panel">
+          <h3><i class="fa-solid fa-location-dot"></i> معلومات الاتصال</h3>
+          <div style="display:grid;gap:14px;font-size:.93rem">
+            <p><i class="fa-solid fa-building" style="color:var(--primary);width:22px"></i> 12 شارع ديدوش مراد، الجزائر العاصمة (عنوان تجريبي)</p>
+            <p><i class="fa-solid fa-phone" style="color:var(--primary);width:22px"></i> 023 45 67 89 — 0550 12 34 56 (أرقام تجريبية)</p>
+            <p><i class="fa-solid fa-envelope" style="color:var(--primary);width:22px"></i> contact@nesda-demo.dz</p>
+            <p><i class="fa-solid fa-clock" style="color:var(--primary);width:22px"></i> الأحد - الخميس: 08:30 - 16:30</p>
+          </div>
+          <h3 style="margin-top:24px"><i class="fa-solid fa-share-nodes"></i> تابعنا على</h3>
+          <div class="soc" style="margin-top:12px">
+            <a href="#" onclick="event.preventDefault();toast('رابط تجريبي للعرض فقط')"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" onclick="event.preventDefault();toast('رابط تجريبي للعرض فقط')"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" onclick="event.preventDefault();toast('رابط تجريبي للعرض فقط')"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" onclick="event.preventDefault();toast('رابط تجريبي للعرض فقط')"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="panel" style="padding:0;overflow:hidden">
+          <h3 style="padding:20px 24px 0"><i class="fa-solid fa-map-location-dot"></i> موقع المؤسسة (خريطة توضيحية)</h3>
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=2.94%2C36.70%2C3.10%2C36.80&layer=mapnik&marker=36.7538%2C3.0588" style="width:100%;height:300px;border:0;margin-top:14px" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/pages.js"></script>
+</body>
+</html>

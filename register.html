@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التسجيل الإلكتروني | NESDA</title>
+<meta name="description" content="منصة الوكالة الوطنية لدعم وتنمية المقاولاتية - مشروع جامعي تجريبي غير رسمي">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b5ed7'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>N</text></svg>">
+</head>
+<body data-page="register">
+<header id="site-header"></header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a> / التسجيل الإلكتروني</div>
+      <h1>التسجيل الإلكتروني</h1>
+      <p>قدّم طلب مرافقة مشروعك عبر المنصة — الحقول المعلّمة بـ <span style="color:#ffb3bd">*</span> إلزامية</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container" style="max-width:860px">
+      <div class="form-card">
+        <form id="regForm" novalidate>
+          <h3 style="margin-bottom:24px"><i class="fa-solid fa-id-card" style="color:var(--primary)"></i> معلومات المترشح</h3>
+          <div class="form-grid">
+            <div class="field"><label>الاسم <span class="req">*</span></label><input name="name" required><span class="err-msg">أدخل الاسم</span></div>
+            <div class="field"><label>اللقب <span class="req">*</span></label><input name="surname" required><span class="err-msg">أدخل اللقب</span></div>
+            <div class="field"><label>تاريخ الميلاد <span class="req">*</span></label><input type="date" name="birth" required><span class="err-msg">أدخل تاريخ الميلاد</span></div>
+            <div class="field"><label>رقم الهاتف <span class="req">*</span></label><input type="tel" name="phone" placeholder="05XXXXXXXX" required><span class="err-msg">أدخل رقم هاتف صحيح</span></div>
+            <div class="field full"><label>البريد الإلكتروني <span class="req">*</span></label><input type="email" name="email" placeholder="example@mail.dz" required><span class="err-msg">أدخل بريداً إلكترونياً صحيحاً</span></div>
+            <div class="field"><label>الولاية <span class="req">*</span></label><select name="wilaya" required><span class="err-msg">اختر الولاية</span></select></div>
+            <div class="field"><label>البلدية <span class="req">*</span></label><input name="commune" required><span class="err-msg">أدخل البلدية</span></div>
+            <div class="field"><label>المستوى التعليمي <span class="req">*</span></label><select name="level" required></select><span class="err-msg">اختر المستوى</span></div>
+            <div class="field"><label>مجال النشاط <span class="req">*</span></label><select name="domain" required></select><span class="err-msg">اختر المجال</span></div>
+            <div class="field full"><label>نوع المشروع <span class="req">*</span></label><select name="ptype" required></select><span class="err-msg">اختر نوع المشروع</span></div>
+            <div class="field full"><label>وصف المشروع <span class="req">*</span></label><textarea name="desc" rows="4" placeholder="اشرح فكرة مشروعك، الجمهور المستهدف، وما يميزه..." required></textarea><span class="err-msg">اكتب وصفاً للمشروع</span></div>
+            <div class="field full"><label>معلومات إضافية <span style="color:var(--muted);font-weight:400">(اختياري)</span></label><textarea name="extra" rows="2" placeholder="خبرات سابقة، شركاء محتملون، احتياجات خاصة..."></textarea></div>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" style="margin-top:26px"><i class="fa-solid fa-paper-plane"></i> إرسال طلب التسجيل</button>
+        </form>
+        <div id="regSuccess" style="display:none;text-align:center;padding:30px 10px">
+          <i class="fa-solid fa-circle-check" style="font-size:4rem;color:var(--accent);margin-bottom:18px"></i>
+          <h2>تم استلام طلبك بنجاح!</h2>
+          <p style="color:var(--muted);margin:12px 0 20px">احتفظ برقم الملف التالي لمتابعة حالة طلبك عبر صفحة "متابعة الملفات":</p>
+          <div style="background:var(--primary-light);border:2px dashed var(--primary);border-radius:12px;padding:16px;font-size:1.4rem;font-weight:900;letter-spacing:2px;color:var(--primary)"><span id="regId"></span></div>
+          <div style="display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap">
+            <button class="btn btn-outline" id="copyId"><i class="fa-solid fa-copy"></i> نسخ الرقم</button>
+            <a class="btn btn-primary" href="track.html"><i class="fa-solid fa-magnifying-glass"></i> متابعة الملف</a>
+            <a class="btn btn-accent" href="index.html">العودة للرئيسية</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/pages.js"></script>
+</body>
+</html>

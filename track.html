@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متابعة الملفات | NESDA</title>
+<meta name="description" content="منصة الوكالة الوطنية لدعم وتنمية المقاولاتية - مشروع جامعي تجريبي غير رسمي">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b5ed7'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>N</text></svg>">
+</head>
+<body data-page="track">
+<header id="site-header"></header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a> / متابعة الملفات</div>
+      <h1>متابعة الملفات</h1>
+      <p>أدخل رقم الملف المكوّن من 8 أرقام لتعرف حالة طلبك لحظة بلحظة</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container" style="max-width:900px">
+      <form id="trackForm" class="search-box" style="max-width:640px">
+        <input id="trackInput" placeholder="NES-2026-0001" style="letter-spacing:1px">
+        <button class="btn btn-primary" type="submit"><i class="fa-solid fa-magnifying-glass"></i> بحث</button>
+      </form>
+      <p style="text-align:center;color:var(--muted);font-size:.85rem;margin-bottom:20px">للتجربة استخدم أحد الأرقام: <b>NES-2026-0001</b> (قيد المراجعة) — <b>NES-2026-0002</b> (تمت الموافقة) — <b>NES-2026-0003</b> (يحتاج استكمالاً)</p>
+      <div id="trackResult"></div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/lang.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/pages.js"></script>
+</body>
+</html>
